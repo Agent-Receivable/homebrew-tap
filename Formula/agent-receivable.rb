@@ -1,5 +1,5 @@
 class AgentReceivable < Formula
-  desc "CLI for the Agent Receivable invoicing platform. Designed for AI agents."
+  desc "Accounts receivable for AI agents — invoicing, collections, and payments, built for automation"
   homepage "https://agentreceivable.com"
   version "0.1.0"
   license :cannot_represent
