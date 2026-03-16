@@ -1,5 +1,5 @@
 class AgentReceivable < Formula
-  desc "Accounts receivable for AI agents — invoicing, collections, and payments, built for automation"
+  desc "Accounts receivable for AI agents — invoicing, collections, and payments. Built for agents like Claude Code, OpenClaw, and others."
   homepage "https://agentreceivable.com"
   version "0.1.0"
   license :cannot_represent
